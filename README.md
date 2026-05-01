@@ -15,9 +15,9 @@
 
 ## 🔐 About Me
 
-> *"Security is not a product, but a process — and governance is the architecture that makes it sustainable."*
+> *"Security is not a product, but a process; and governance is the architecture that makes it sustainable."*
 
-I'm a **Governance, Risk & Compliance (GRC) Engineer** and cybersecurity subject matter expert with deep specialization in designing, implementing, and maturing enterprise security programs across highly regulated industries including finance, healthcare, and critical infrastructure.
+I am a **Governance, Risk & Compliance (GRC) Engineer** and cybersecurity subject matter expert with deep specialization in designing, implementing, and maturing enterprise security programs across highly regulated industries including finance, healthcare, and critical infrastructure.
 
 My work bridges the gap between **executive risk strategy**, **regulatory compliance obligations**, and **technical security control implementation** — translating complex frameworks into actionable, auditable programs that survive scrutiny from both regulators and adversaries.
 
@@ -43,7 +43,7 @@ My work bridges the gap between **executive risk strategy**, **regulatory compli
 - Third-Party Risk Management (TPRM)
 - Vendor Risk Assessment & Due Diligence
 - Security Awareness Program Design
-- GRC Platform Implementation (Archer, ServiceNow, Vanta)
+- GRC Platform Implementation (Archer, Aravo, ServiceNow, Drata, Vanta)
 
 </td>
 <td valign="top" width="33%">
@@ -150,13 +150,10 @@ My work bridges the gap between **executive risk strategy**, **regulatory compli
 
 | Certification | Issuing Body | Domain |
 |:---|:---|:---|
-| Certified Information Systems Security Professional (CISSP) | ISC² | Security Leadership |
 | Certified Information Security Manager (CISM) | ISACA | Security Management |
-| Certified in Risk and Information Systems Control (CRISC) | ISACA | Risk Management |
-| Certified in the Governance of Enterprise IT (CGEIT) | ISACA | IT Governance |
-| ISO/IEC 27001:2022 Lead Implementer | PECB | ISMS Implementation |
-| ISO/IEC 27001:2022 Lead Auditor | PECB | ISMS Auditing |
-| Certified Cloud Security Professional (CCSP) | ISC² | Cloud Security |
+| Certified Information Systems Auditor (CISA) | ISACA | Risk Management |
+| ISO/IEC 27001:2013 Lead Auditor | TUV-SUD | ISMS Auditing |
+| ISO/IEC 42001:2023 Lead Auditor | TUV-SUD | AIMS Auditing |
 
 > ⚠️ *Update this section with your actual active certifications.*
 
@@ -164,12 +161,12 @@ My work bridges the gap between **executive risk strategy**, **regulatory compli
 
 ## 📬 Let's Connect
 
-I'm always open to discussing enterprise GRC strategy, security program design, compliance automation, and the intersection of cybersecurity with business risk. Reach out for collaboration, speaking engagements, or advisory work.
+I am always open to discussing enterprise GRC strategy, security program design, compliance automation, and the intersection of cybersecurity with business risk. Reach out for collaboration, speaking engagements, or advisory work.
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/cyberzeshan)
-[![Email](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zeshanxperia@gmail.com)
+[![Email](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zeshan.cyberrisk@gmail.com)
 
 </div>
 
