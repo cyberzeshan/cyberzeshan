@@ -155,8 +155,6 @@ My work bridges the gap between **executive risk strategy**, **regulatory compli
 | ISO/IEC 27001:2013 Lead Auditor | TUV-SUD | ISMS Auditing |
 | ISO/IEC 42001:2023 Lead Auditor | TUV-SUD | AIMS Auditing |
 
-> ⚠️ *Update this section with your actual active certifications.*
-
 ---
 
 ## 📬 Let's Connect
