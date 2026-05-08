@@ -7,7 +7,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/cyberzeshan)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zeshan.cyberrisk@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cyberzeshan)
-[![GitHub followers](https://img.shields.io/github/followers/cyberzeshan?style=for-the-badge&color=00D9FF&label=Followers)](https://github.com/cyberzeshan?tab=followers)
 
 </div>
 
@@ -15,11 +14,11 @@
 
 ## 🔐 About Me
 
-> *"Security is not a product, but a process; and governance is the architecture that makes it sustainable."*
+> *"Security is not a product, but a process &#124; Governance is the architecture that makes it sustainable."*
 
 I am a **Governance, Risk & Compliance (GRC) Engineer** and cybersecurity subject matter expert with deep specialization in designing, implementing, and maturing enterprise security programs across highly regulated industries including finance, healthcare, and critical infrastructure.
 
-My work bridges the gap between **executive risk strategy**, **regulatory compliance obligations**, and **technical security control implementation** — translating complex frameworks into actionable, auditable programs that survive scrutiny from both regulators and adversaries.
+My work bridges the gap between **executive risk strategy**, **regulatory compliance obligations**, and **technical security control implementation**: translating complex frameworks into actionable, auditable programs that survive scrutiny from both regulators and adversaries.
 
 ```
 📍 Domains    →  Enterprise Risk · Compliance Engineering · Security Architecture · Audit & Assurance
@@ -122,12 +121,13 @@ My work bridges the gap between **executive risk strategy**, **regulatory compli
 
 | Repository | Description | Focus |
 |:---|:---|:---|
-| [🔧 **grc-framework-toolkit**](https://github.com/cyberzeshan/grc-framework-toolkit) | End-to-end implementation guides for NIST CSF 2.0, ISO 27001:2022 & RMF — with gap analysis templates, implementation roadmaps, and control mapping matrices | `NIST` `ISO-27001` `FedRAMP` |
+| [🔧 **grc-engineered**](https://github.com/cyberzeshan/grc-engineered) | Engineering-grade GRC automation: seven AI agents for control mapping, evidence review, TPRM triage, policy drafting, and AI governance. Built on Claude API | `grc-engineering` `compliance-automation` `ai-governance` |
+| [🔧 **grc-framework-toolkit**](https://github.com/cyberzeshan/grc-framework-toolkit) | End-to-end implementation guides for NIST CSF 2.0, ISO 27001:2022 & RMF with gap analysis templates, implementation roadmaps, and control mapping matrices | `NIST` `ISO-27001` `FedRAMP` |
 | [⚠️ **risk-management-playbook**](https://github.com/cyberzeshan/risk-management-playbook) | Enterprise risk register templates, FAIR quantitative models, STRIDE/PASTA threat modeling playbooks, and BIA frameworks ready for production use | `FAIR` `Threat-Modeling` `Risk-Register` |
 | [🤖 **compliance-automation**](https://github.com/cyberzeshan/compliance-automation) | Python-based compliance scanners, SOC 2 & ISO 27001 automated checklists, evidence collection scripts, and continuous compliance monitoring pipelines | `SOC2` `Python` `Automation` |
-| [📋 **security-policy-library**](https://github.com/cyberzeshan/security-policy-library) | 40+ enterprise-grade security policy templates mapped to NIST CSF, ISO 27001 & CIS Controls — including AUP, ISMS Policy, Access Control, IR, and Vendor Risk | `Policy` `Governance` `Templates` |
+| [📋 **security-policy-library**](https://github.com/cyberzeshan/security-policy-library) | 40+ enterprise-grade security policy templates mapped to NIST CSF, ISO 27001 & CIS Controls including AUP, ISMS Policy, Access Control, IR, and Vendor Risk | `Policy` `Governance` `Templates` |
 | [🔍 **cybersecurity-audit-toolkit**](https://github.com/cyberzeshan/cybersecurity-audit-toolkit) | Internal audit programs, control testing workpapers, SOC 2 evidence request lists, and audit report templates aligned to IIA standards | `Audit` `SOC2` `Control-Testing` |
-| [🗺️ **mitre-attack-grc-mapping**](https://github.com/cyberzeshan/mitre-attack-grc-mapping) | Comprehensive mapping of MITRE ATT&CK Enterprise techniques to NIST SP 800-53, ISO 27001 Annex A, and CIS Controls v8 — with detection and mitigation guidance | `MITRE` `ATT&CK` `Control-Mapping` |
+| [🗺️ **mitre-attack-grc-mapping**](https://github.com/cyberzeshan/mitre-attack-grc-mapping) | Comprehensive mapping of MITRE ATT&CK Enterprise techniques to NIST SP 800-53, ISO 27001 Annex A, and CIS Controls v8 with detection and mitigation guidance | `MITRE` `ATT&CK` `Control-Mapping` |
 
 </div>
 
