@@ -121,7 +121,7 @@ My work bridges the gap between **executive risk strategy**, **regulatory compli
 
 | Repository | Description | Focus |
 |:---|:---|:---|
-| [🧬⚙️ **grc-engineered**](https://github.com/cyberzeshan/grc-engineered) | Engineering-grade GRC automation: seven AI agents for control mapping, evidence review, TPRM triage, policy drafting, and AI governance. Built on Claude API | `grc-engineering` `compliance-automation` `ai-governance` |
+| [⚙️ **grc-engineered**](https://github.com/cyberzeshan/grc-engineered) | Engineering-grade GRC automation: seven AI agents for control mapping, evidence review, TPRM triage, policy drafting, and AI governance. Built on Claude API | `grc-engineering` `compliance-automation` `ai-governance` |
 | [🔧 **grc-framework-toolkit**](https://github.com/cyberzeshan/grc-framework-toolkit) | End-to-end implementation guides for NIST CSF 2.0, ISO 27001:2022 & RMF with gap analysis templates, implementation roadmaps, and control mapping matrices | `NIST` `ISO-27001` `FedRAMP` |
 | [⚠️ **risk-management-playbook**](https://github.com/cyberzeshan/risk-management-playbook) | Enterprise risk register templates, FAIR quantitative models, STRIDE/PASTA threat modeling playbooks, and BIA frameworks ready for production use | `FAIR` `Threat-Modeling` `Risk-Register` |
 | [🤖 **compliance-automation**](https://github.com/cyberzeshan/compliance-automation) | Python-based compliance scanners, SOC 2 & ISO 27001 automated checklists, evidence collection scripts, and continuous compliance monitoring pipelines | `SOC2` `Python` `Automation` |
